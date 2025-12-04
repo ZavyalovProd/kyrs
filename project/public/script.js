@@ -5,7 +5,6 @@ let userColors = {}
 
 function getUserColor(userId) {
     if (userColors[userId] === undefined) {
-        // простой, примитивный "рандом"
         let colors = ["#ff9090", "#90b2ff", "#90ffb8", "#ffe490", "#d490ff"]
         let index = userId % colors.length
         userColors[userId] = colors[index]
