@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatApp</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="auth-screen" class="screen active">
+      <div class="auth-card">
+        <div class="auth-logo">
+          <img src="img/logo.png" alt="ChatApp Logo" />
+        </div>
+        <h2>Вход / Регистрация</h2>
+        <form id="auth-form">
+          <input id="email" type="email" placeholder="Email" required />
+          <input id="password" type="password" placeholder="Пароль" required />
+          <input id="name" type="text" placeholder="Имя (для регистрации)" />
+          <div class="auth-buttons">
+            <button type="submit" data-action="register" class="btn btn-primary">Регистрация</button>
+            <button type="submit" data-action="login" class="btn btn-secondary">Войти</button>
+          </div>
+        </form>
+        <p id="auth-error" class="error"></p>
+      </div>
+    </div>
+
+    <div id="app-screen" class="screen">
+      <div class="sidebar">
+        <div class="sidebar-header">
+          <img src="img/logo.png" alt="ChatApp" class="sidebar-logo" />
+          <h3>Чаты</h3>
+          <button id="logout" class="btn-logout">Выйти</button>
+        </div>
+        <div id="chat-list" class="chat-list"></div>
+        <div class="sidebar-newchat">
+          <input id="new-chat-name" placeholder="Новый чат" />
+          <button id="create-chat" class="btn-add">+</button>
+        </div>
+      </div>
+
+      <div class="chat-window">
+        <div id="chat-header" class="chat-header">
+          <div class="header-title">Выберите чат</div>
+        </div>
+        <div id="messages" class="messages"></div>
+        <div class="message-input">
+          <input id="msg-text" placeholder="Сообщение..." />
+          <button id="send-message" class="btn-send">Отправить</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
